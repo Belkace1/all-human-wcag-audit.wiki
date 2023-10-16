@@ -1,11 +1,11 @@
 WCAG Audit
 
-![Accessibility percentage]![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/c06ad207-588c-4e94-b0a8-d67d6f1b0bd2)
+![Accessibility percentage](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/c06ad207-588c-4e94-b0a8-d67d6f1b0bd2)
 
 Voor het thema toegankelijk gingen we aan de slag met het vinden van slecht scorende websites. Dit deden wij door gebruik te maken van de lighthouse test. Na het bezoeken van meerdere websites heb ervoor gekozen om Intertoys te analyseren. Dat komt omdat ik meerdere websites vond met 75% score en hoger, maar Intertoys had een lagere score met 69%.
 
-![Accessibility issues](image-1.png)
-![Accessibility issues](image-2.png)
+![Accessibility issues](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/5a8fbe19-253d-48f3-944e-1ec93316b02d)
+![Accissibility issues](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/f03ef484-94b7-40a7-b22b-86bf98a88a73)
 
 Nadat ik de lighthouse test heb gebruikt, ben ik gaan checken op de issues die tevoor zijn gekomen. De eerste issues zijn de ARIA roles die hun children roles nodig hebben. Deze zijn niet goed in code geschreven waardoor de ervaring van de klanten gehinderd wordt door het gebrek van assistive technology. Hierdoor werken functies zoals screen readers niet. 
 
