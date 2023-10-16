@@ -1,6 +1,6 @@
 WCAG Audit
 
-![Accessibility percentage](image.png)
+![Accessibility percentage]![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/c06ad207-588c-4e94-b0a8-d67d6f1b0bd2)
 
 Voor het thema toegankelijk gingen we aan de slag met het vinden van slecht scorende websites. Dit deden wij door gebruik te maken van de lighthouse test. Na het bezoeken van meerdere websites heb ervoor gekozen om Intertoys te analyseren. Dat komt omdat ik meerdere websites vond met 75% score en hoger, maar Intertoys had een lagere score met 69%.
 
