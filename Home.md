@@ -15,4 +15,4 @@ Bij de navigatie aspect zijn er ook issues. De ID namen zijn niet uniek waardoor
 
 Ten slotte is er bij de tables and lists ook issues. Bij een lijst die geldig is moet er een parent element zijn (ul of ol elements) en child elementen (li element). Dit is bij intertoys niet het geval.
 
-bron: https://www.intertoys.nl/
+Gekozen website: https://www.intertoys.nl/
