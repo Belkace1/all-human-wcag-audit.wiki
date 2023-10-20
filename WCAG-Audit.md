@@ -1,4 +1,4 @@
-WCAG Audit
+## Lighthouse test (automatic)
 
 ![Accessibility percentage](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/c06ad207-588c-4e94-b0a8-d67d6f1b0bd2)
 
