@@ -42,22 +42,27 @@ Custom controls have ARIA roles: Bij deze moeten de custom controls een ARIA rol
 ## Kleurtest:
 Volgens de lighthouse test heeft de website van Intertoys issues met low-contrast text. De achtergrond en voorgrond kleuren hebben niet goed genoeg contrast ratio. Bij de kleurtest gaan we kijken waar Intertoys wel goed gebruik maakt van contrast en waar dat niet het geval is. Hiervoor maak ik gebruik van de app: Colour Contrast Analyser (CCA). Een goede contrastverhouding begint bij 4,5:1 voor gewone tekst. Hierbij is 1,0:1 contrastloos en 21,0:1 het maximaal mogelijke contrast.
 
-Helemaal bovenop zien we een stuk tekst met geel achtergrond. Dit is een voorbeeld van goed contrast. De contrast ratio van dit gedeelte is 15.6.1, wat best hoog is. 
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/4b14c4ff-8f5c-4d68-8a69-306b24ed81ad)
+
+Helemaal bovenop zien we een stuk tekst met geel achtergrond. Dit is een voorbeeld van goed contrast. De contrast ratio van dit gedeelte is 15.6.1, wat best hoog is. 
+
 
 Onder dit gedeelte zien we gelijk een grijze navigation bar. 
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/ff35cf3f-0bd6-4b59-b13c-f1da3823e9c3)
 
 Door de CCA te gebruiken blijkt dat de linker deel een goede contrast ratio heeft. Een combinatie van grijs en zwart blijkt goed te werken voor contrast. Het probleem is het rechter kant van de navigatiebalk. Deze heeft maar een contrast ratio van 2.7:1. Rode kleuren met lichte kleuren hebben niet genoeg contrast omdat rood zelf een licht kleur is. Als de kleuren in zwart-wit mode worden gezet dan zou het heel moeilijk zijn om de rode kleuren te zien. 
 
+
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/5f420de0-64aa-488e-960a-5e3438258ad4)
+
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/a6a68593-af4b-46e2-91e3-4724801e5653)
 
 Deze oranje kleur wordt vaker gebruikt met een licht achtergrond. Een voorbeeld hiervan is deze foto die de aandacht pakt van de lezer. Deze foto heeft een oranje kleur met geel en wit achtergrond. Dit is nogmaals geen goede contrast ratio. Volgens de CCA is de contrast ratio van de gele en oranje kleur 2.5:1, dat is best laag. De contrast tussen de oranje kleur en de wit kleur is ook laag, met een score van 3.4:1. 
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/ec892477-00ae-497b-a902-beb17aa480b8)
 
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/cf994aa6-d48b-4157-946d-54d0b70f3a30)
 
-![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/a6a68593-af4b-46e2-91e3-4724801e5653)
+
 
 
 ## Feedback presentatie:
