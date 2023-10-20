@@ -63,7 +63,7 @@ Deze oranje kleur wordt vaker gebruikt met een licht achtergrond. Een voorbeeld 
 
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/cf994aa6-d48b-4157-946d-54d0b70f3a30)
 
-
+De conclusie die we kunnen trekken uit deze kleurtest is dat Intertoys veel meer moet opletten op het kiezen van hun kleuren en verbeteringen moet maken in hun color contrast ratio. De website heeft wel stukjes waarin er goed gebruik wordt gemaakt van contrast, maar dit is nog niet overal het geval.
 
 
 ## Feedback presentatie:
