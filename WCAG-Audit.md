@@ -31,6 +31,8 @@ Visual order on the page follows DOM order: De volgorde van de tab is in logisch
 
 User focus is not accidentally trapped in a region: De bedoeling is om te kijken of de tab button blijft hangen bij een deel van de website. Dit is niet het geval bij Intertoys waardoor de website een klein beetje meer accessible is.
 
+The user's focus is directed to new content added to the page: Hierbij is het de bedoeling dat je kan zien wanneer je bij een nieuwe pagina bent en dat het duidelijk is voor mensen die een screenreader gebruiken. Dit is het geval omdat je bij Intertoys altijd terug kan gaan naar home als je op een andere pagina bent.
+
 ## Feedback presentatie:
 Het is handig om te kijken naar de code die aangegeven wordt als issue bij de lighthouse test. Hierbij is het makkelijker om te zien wat er fout is gegaan en kan je het ook beter begrijpen. Een voorbeeld hiervan:
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/6d2063d8-c03f-4050-83fc-c87891a049e8)
