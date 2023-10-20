@@ -24,6 +24,13 @@ Bij deze test moest ik checken wat er zou gebeuren als ik tab klik wanneer ik de
 Interactive elements indicate their purpose and state: 
 Hierbij kijken we of je interactieve elementen kan bereiken door tab te gebruiken en of dit wel makkelijk te zien is. Dit is niet het geval bij Intertoys, als je op tab klikt gebeurt er niks.
 
+## Feedback presentatie:
+Het is handig om te kijken naar de code die aangegeven wordt als issue bij de lighthouse test. Hierbij is het makkelijker om te zien wat er fout is gegaan en kan je het ook beter begrijpen. Een voorbeeld hiervan:
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/6d2063d8-c03f-4050-83fc-c87891a049e8)
+
+Daarnaast werd ik ook verteld om een screenreader te gebruiken om te zien hoe de website werkelijk reageert op een screenreader. Zo kan je zien hoe accessible een website is. Ten slotte is het handig om wat meer conclusies te trekken uit de gevonden issues.
+
+
 
 
 Gekozen website: https://www.intertoys.nl/
