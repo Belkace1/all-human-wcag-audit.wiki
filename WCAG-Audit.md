@@ -33,6 +33,33 @@ User focus is not accidentally trapped in a region: De bedoeling is om te kijken
 
 The user's focus is directed to new content added to the page: Hierbij is het de bedoeling dat je kan zien wanneer je bij een nieuwe pagina bent en dat het duidelijk is voor mensen die een screenreader gebruiken. Dit is het geval omdat je bij Intertoys altijd terug kan gaan naar home als je op een andere pagina bent.
 
+Offscreen content is hidden from assistive technology: Om te testen of de offscreen content verborgen is van de assistive technology heb ik gebruik gemaakt van een screenreader. De bedoeling is dat de screenreader niks zegt wat niet in de scherm staat. Bij Intertoys leest de screenreader geen verborgen content waardoor Intertoys dit goed doet.
+
+Custom controls have associated labels: De bedoeling is dat aangepaste bedieningselementen focusbaar zijn op de website. Dit kan je checken door op tab te klikken. Nogmaals dit is bij Intertoys niet het geval.
+
+Custom controls have ARIA roles: Bij deze moeten de custom controls een ARIA role hebben. Om dit te kunnen checken gebruiken wij een screenreader om te kijken of de custom controls wel lezen wat er hoort gelezen te worden. Bij Intertoys werkt de screenreader hierbij niet zo goed, hij signaleerd niet goed wanneer het een button is.
+
+## Kleurtest:
+Volgens de lighthouse test heeft de website van Intertoys issues met low-contrast text. De achtergrond en voorgrond kleuren hebben niet goed genoeg contrast ratio. Bij de kleurtest gaan we kijken waar Intertoys wel goed gebruik maakt van contrast en waar dat niet het geval is. Hiervoor maak ik gebruik van de app: Colour Contrast Analyser (CCA). Een goede contrastverhouding begint bij 4,5:1 voor gewone tekst. Hierbij is 1,0:1 contrastloos en 21,0:1 het maximaal mogelijke contrast.
+
+Helemaal bovenop zien we een stuk tekst met geel achtergrond. Dit is een voorbeeld van goed contrast. De contrast ratio van dit gedeelte is 15.6.1, wat best hoog is. 
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/4b14c4ff-8f5c-4d68-8a69-306b24ed81ad)
+
+Onder dit gedeelte zien we gelijk een grijze navigation bar. 
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/ff35cf3f-0bd6-4b59-b13c-f1da3823e9c3)
+
+Door de CCA te gebruiken blijkt dat de linker deel een goede contrast ratio heeft. Een combinatie van grijs en zwart blijkt goed te werken voor contrast. Het probleem is het rechter kant van de navigatiebalk. Deze heeft maar een contrast ratio van 2.7:1. Rode kleuren met lichte kleuren hebben niet genoeg contrast omdat rood zelf een licht kleur is. Als de kleuren in zwart-wit mode worden gezet dan zou het heel moeilijk zijn om de rode kleuren te zien. 
+
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/5f420de0-64aa-488e-960a-5e3438258ad4)
+
+Deze oranje kleur wordt vaker gebruikt met een licht achtergrond. Een voorbeeld hiervan is deze foto die de aandacht pakt van de lezer. Deze foto heeft een oranje kleur met geel en wit achtergrond. Dit is nogmaals geen goede contrast ratio. Volgens de CCA is de contrast ratio van de gele en oranje kleur 2.5:1, dat is best laag. De contrast tussen de oranje kleur en de wit kleur is ook laag, met een score van 3.4:1. 
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/ec892477-00ae-497b-a902-beb17aa480b8)
+
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/cf994aa6-d48b-4157-946d-54d0b70f3a30)
+
+![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/a6a68593-af4b-46e2-91e3-4724801e5653)
+
+
 ## Feedback presentatie:
 Het is handig om te kijken naar de code die aangegeven wordt als issue bij de lighthouse test. Hierbij is het makkelijker om te zien wat er fout is gegaan en kan je het ook beter begrijpen. Een voorbeeld hiervan:
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/6d2063d8-c03f-4050-83fc-c87891a049e8)
