@@ -24,9 +24,12 @@ Bij deze test moest ik checken wat er zou gebeuren als ik tab klik wanneer ik de
 Interactive elements indicate their purpose and state: 
 Hierbij kijken we of je interactieve elementen kan bereiken door tab te gebruiken en of dit wel makkelijk te zien is. Dit is niet het geval bij Intertoys, als je op tab klikt gebeurt er niks.
 
-The page has a logical tab order: Hierbij moest ik kijken of de orde van tab wel in goede volgorde is. Over het algemeen moet de focus de leesvolgorde volgen, van links naar rechts, van boven naar beneden op uw pagina. Als ik op tab klik dan zie ik niks gebeuren, wel zie ik onderaan een link veranderen van naam. Dit betekent dat de tab button naar een andere deel van de website stuurt. Het volgt de volgorde door bovenaan te beginnen van links naar rechts, alleen zijn de linknamen vaag en is het niet visueel te zien waar je echt bent.
+The page has a logical tab order: Hierbij moest ik kijken of de orde van tab wel in goede volgorde is. Over het algemeen moet de focus de leesvolgorde volgen, van links naar rechts, van boven naar beneden op uw pagina. Als ik op tab klik dan zie ik niks gebeuren, wel zie ik onderaan een link veranderen van naam. Dit betekent dat de tab button naar een andere deel van de website stuurt. Het volgt de volgorde door bovenaan te beginnen van links naar rechts, alleen zijn de linknamen vaag en is het niet visueel te zien waar je echt bent. 
 ![image](https://github.com/Belkace1/all-human-wcag-audit/assets/59538876/57509ecb-3c31-4de5-aa94-839725b4cd17)
 
+Visual order on the page follows DOM order: De volgorde van de tab is in logische orde waardoor de visual order van de DOM order ook goed is. De tab button lijdt niet naar een plek dat buiten het scherm is.
+
+User focus is not accidentally trapped in a region: De bedoeling is om te kijken of de tab button blijft hangen bij een deel van de website. Dit is niet het geval bij Intertoys waardoor de website een klein beetje meer accessible is.
 
 ## Feedback presentatie:
 Het is handig om te kijken naar de code die aangegeven wordt als issue bij de lighthouse test. Hierbij is het makkelijker om te zien wat er fout is gegaan en kan je het ook beter begrijpen. Een voorbeeld hiervan:
